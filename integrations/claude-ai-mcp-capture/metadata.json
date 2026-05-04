@@ -1,0 +1,20 @@
+{
+  "name": "Claude.ai MCP Capture",
+  "description": "Use Claude.ai's native MCP connector for ambient capture and recall against your Open Brain. No wrapper, no app switch — works today against OB1's existing auth.",
+  "category": "integrations",
+  "author": {
+    "name": "yuens1002",
+    "github": "yuens1002"
+  },
+  "version": "1.0.0",
+  "requires": {
+    "open_brain": true,
+    "services": ["Claude.ai (Pro, Team, or Enterprise)"],
+    "tools": []
+  },
+  "tags": ["claude", "mcp", "capture", "recall", "ambient", "claude-ai"],
+  "difficulty": "beginner",
+  "estimated_time": "5 minutes",
+  "created": "2026-05-04",
+  "updated": "2026-05-04"
+}
